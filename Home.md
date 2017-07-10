@@ -6,4 +6,4 @@ Welcome to the NumberServiceProject wiki!
 4. Select the project NumberServiceProject from the system.
 5. Go to the file TestRunner.java. 
 6. Right click and run as JUnit Test.
-7. Check the results in JUnit console.
+7. Check the test results in JUnit console.
